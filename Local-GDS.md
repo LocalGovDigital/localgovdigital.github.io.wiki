@@ -1,3 +1,8 @@
+This is a collection of blog posts and articles about the "Local GDS" debate, which focusses on two ideas, as well as other topics:
+
+* **Local GDS**: a team for local government similar to GDS for central gov.
+* **local.gov.uk**: a single website for local government.
+
 # 2014
 
 ## August
