@@ -24,6 +24,13 @@
 * [A web manager in Cornwall](http://cornwallwebguy.blogspot.co.uk/2014/01/ok-i-much.html), Jason Williams
 * [Let’s Replace Council Websites with Local.Gov.Uk – a GDS for Local Government](http://therichardcopley.wordpress.com/2014/01/06/lets-replace-council-websites-with-local-gov-uk-a-gds-for-local-government/), Richard Copley
 
+# 2013
+
+## December
+
+<blockquote class="twitter-tweet" lang="en"><p>I reckon it would be possible to build a GDS platform for all <a href="https://twitter.com/hashtag/localgov?src=hash">#localgov</a> for the price of the new Birmingham Library website <a href="https://twitter.com/hashtag/socitm2013?src=hash">#socitm2013</a></p>&mdash; Dominic Campbell (@dominiccampbell) <a href="https://twitter.com/dominiccampbell/statuses/410350404229427200">December 10, 2013</a></blockquote>
+<script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
+
 # 2012
 
 ## June
