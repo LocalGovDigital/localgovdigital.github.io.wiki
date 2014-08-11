@@ -18,6 +18,7 @@
 
 ## January
 
+* [  Could a government digital service for local government work?](http://www.theguardian.com/local-government-network/2014/jan/25/local-government-digital-service-gds), Ben Matthews in the Guardian
 * [How to create a Local Government Digital Service](http://www.computerweekly.com/opinion/How-to-create-a-Local-Government-Digital-Service), Richard Copley, Computer Weekly
 * [Let's Replace Council Websites with Local.Gov.Uk - a GDS for Local Government](http://efficiency.governmentcomputing.com/features/lets-replace-council-websites-with-localgovuk---a-gds-for-local-government-4157269)
 * [Is Local GDS a good idea?](http://www.demsoc.org/2014/01/08/is-local-gds-a-good-idea/), Demsoc
