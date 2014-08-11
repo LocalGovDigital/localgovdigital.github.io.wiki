@@ -14,6 +14,8 @@
 
 * [Is Local GDS a good idea?](http://www.demsoc.org/2014/01/08/is-local-gds-a-good-idea/), Demsoc
 * [That local GDS conversation again....](http://carlhaggerty.wordpress.com/2014/01/08/that-local-gds-conversation-again/), Carl Haggerty
+* [A GDS for local government?](http://www.simonwakeman.com/blog/2014/01/08/a-gds-for-local-government/), Simon Wakeman
+* [Let’s Replace Council Websites with Local.Gov.Uk – a GDS for Local Government](http://therichardcopley.wordpress.com/2014/01/06/lets-replace-council-websites-with-local-gov-uk-a-gds-for-local-government/), Richard Copley
 
 # 2012
 
