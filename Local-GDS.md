@@ -1,5 +1,9 @@
 # 2014
 
+## August
+
+* [Render unto Ceasar](http://benproctor.co.uk/?p=175), Ben Proctor
+
 ## July
 
 * [GDS for local? A shopping list, not a monolith.](https://fromsmallseeds.wordpress.com/2014/07/04/gds-for-local-a-shopping-list-not-a-monolith/), Sarah Prag
