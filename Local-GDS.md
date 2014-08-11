@@ -13,6 +13,7 @@
 
 ## June
 
+* [No to single local government website, yes to common platform for local government tools and applications, says Socitm](http://www.socitm.net/press/no-single-local-government-website-yes-common-platform-local-government-tools-and-applications), Martin Ferguson, Vicky Sargent, Socitm
 * [Local government digital service series](http://bm.wel.by/series/local-government-digital-service/), Ben Welby
 
 ## January
