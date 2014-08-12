@@ -11,6 +11,7 @@ This is a collection of blog posts and articles about the "Local GDS" debate, wh
 
 ## July
 
+* [A single website for local government: an idea worth pursuing?](https://www.socitm.net/system/files/Briefing-67-A%20single%20website%20for%20local%20government_0.pdf), Socitm Briefing
 * [Localgov Digital G+ post](https://plus.google.com/101356136380849874408/posts/iqMgDZVQyxQ), Glenn Reuben
 * [What impact would a Local GDS have on the market?](http://onturbulence.wordpress.com/2014/07/17/what-impact-would-a-local-gds-have-on-the-market/), Gavin Beckett
 * [What should digital government look like in the local government sector?](http://policybytes.org.uk/digital-government-look-like-local-government-sector/), Eddie Copeland
