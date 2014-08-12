@@ -50,5 +50,14 @@ This is a collection of blog posts and articles about the "Local GDS" debate, wh
 
 * [Does local government need a local government digital service?](https://gds.blog.gov.uk/2012/03/07/does-local-government-need-a-local-government-digital-service/), Carl Haggerty
 
+## February
 
+* [Government as a local platform?](http://bm.wel.by/2012/02/03/government-as-a-local-platform/), Ben Welby
+
+# 2011
+
+## May
+
+* [Alpha(Local)Gov](http://bm.wel.by/2011/05/13/alphalocalgov/), Ben Welby
+* [Alpha.gov.uk ](http://andrewbeeken.co.uk/2011/05/12/alpha-gov-uk/), Andrew Beeken
 
