@@ -5,6 +5,9 @@
   * [Twitter](https://twitter.com/LocalGovDigital)
 * [Knowledge Hub](https://knowledgehub.local.gov.uk/)
 * [DCLG Local Digital Campaign](http://www.localdirect.gov.uk/about-us/local-digital-campaign/)
+* [Local Government Association](http://www.local.gov.uk/)
+* [Socitm](http://www.socitm.net/)
+* [Digital by Default News](http://www.digitalbydefaultnews.co.uk/) - includes newsletter
 
 ## Newsletters
 
