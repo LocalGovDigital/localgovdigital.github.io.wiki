@@ -8,6 +8,7 @@
 * [Local Government Association](http://www.local.gov.uk/)
 * [Socitm](http://www.socitm.net/)
 * [Digital by Default News](http://www.digitalbydefaultnews.co.uk/) - includes newsletter
+* [UKAuthority](http://www.ukauthority.com/) - includes newsletter
 
 ## Newsletters
 
