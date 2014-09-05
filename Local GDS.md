@@ -1,0 +1,69 @@
+This is a collection of blog posts and articles about the "Local GDS" debate, which focusses on two ideas, as well as other topics:
+
+* **Local GDS**: a team for local government similar to GDS for central gov.
+* **local.gov.uk**: a single website for local government.
+
+# 2014
+
+## September
+
+* [Call for a local digital service](http://www.ukauthority.com/news/4909/call-for-local-digital-service), UKAuthority.com
+* [LocalGov Digital: Socitm Response](http://localgovdigital.info/news/a-local-government-digital-service-our-thoughts-on-socitm-briefing/), LGD
+* [Socitm proposes the creation of a LGDS](http://www.socitm.net/news/socitm-proposes-creation-local-government-digital-service), Socitm
+
+
+## August
+
+* [Render unto Ceasar](http://benproctor.co.uk/?p=175), Ben Proctor
+
+## July
+
+* [A single website for local government: an idea worth pursuing?](https://www.socitm.net/system/files/Briefing-67-A%20single%20website%20for%20local%20government_0.pdf), Socitm Briefing
+* [Localgov Digital G+ post](https://plus.google.com/101356136380849874408/posts/iqMgDZVQyxQ), Glenn Reuben
+* [What impact would a Local GDS have on the market?](http://onturbulence.wordpress.com/2014/07/17/what-impact-would-a-local-gds-have-on-the-market/), Gavin Beckett
+* [What should digital government look like in the local government sector?](http://policybytes.org.uk/digital-government-look-like-local-government-sector/), Eddie Copeland
+* [Local government](http://blog.memespring.co.uk/2014/07/06/local-government/), Richard Pope
+* [One Local Gov Digital: some further thoughts](http://bytherye.com/?p=702), Rob Miller
+* [GDS for local? A shopping list, not a monolith.](https://fromsmallseeds.wordpress.com/2014/07/04/gds-for-local-a-shopping-list-not-a-monolith/), Sarah Prag
+
+## June
+
+* [A single website for local government](http://philrumens.blogspot.co.uk/2014/06/this-week-ive-seen-discussion-about.html), Phil Rumens
+* [Could the ECB inspire a Local GDS? ](http://philrumens.blogspot.co.uk/2014/06/could-ecb-inspire-local-gds.html), Phil Rumens
+* [No to single local government website, yes to common platform for local government tools and applications, says Socitm](http://www.socitm.net/press/no-single-local-government-website-yes-common-platform-local-government-tools-and-applications), Martin Ferguson, Vicky Sargent, Socitm
+* [Local government digital service series](http://bm.wel.by/series/local-government-digital-service/), Ben Welby
+
+## January
+
+* [  Could a government digital service for local government work?](http://www.theguardian.com/local-government-network/2014/jan/25/local-government-digital-service-gds), Ben Matthews in the Guardian
+* [How to create a Local Government Digital Service](http://www.computerweekly.com/opinion/How-to-create-a-Local-Government-Digital-Service), Richard Copley, Computer Weekly
+* [Let's Replace Council Websites with Local.Gov.Uk - a GDS for Local Government](http://efficiency.governmentcomputing.com/features/lets-replace-council-websites-with-localgovuk---a-gds-for-local-government-4157269)
+* [Is Local GDS a good idea?](http://www.demsoc.org/2014/01/08/is-local-gds-a-good-idea/), Demsoc
+* [That local GDS conversation again....](http://carlhaggerty.wordpress.com/2014/01/08/that-local-gds-conversation-again/), Carl Haggerty
+* [A GDS for local government?](http://www.simonwakeman.com/blog/2014/01/08/a-gds-for-local-government/), Simon Wakeman
+* [A web manager in Cornwall](http://cornwallwebguy.blogspot.co.uk/2014/01/ok-i-much.html), Jason Williams
+* [Let’s Replace Council Websites with Local.Gov.Uk – a GDS for Local Government](http://therichardcopley.wordpress.com/2014/01/06/lets-replace-council-websites-with-local-gov-uk-a-gds-for-local-government/), Richard Copley
+
+# 2013
+
+## December
+
+<blockquote class="twitter-tweet" lang="en"><p>I reckon it would be possible to build a GDS platform for all <a href="https://twitter.com/hashtag/localgov?src=hash">#localgov</a> for the price of the new Birmingham Library website <a href="https://twitter.com/hashtag/socitm2013?src=hash">#socitm2013</a></p>&mdash; Dominic Campbell (@dominiccampbell) <a href="https://twitter.com/dominiccampbell/statuses/410350404229427200">December 10, 2013</a></blockquote>
+<script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
+
+# 2012
+
+## June
+
+* [Does local government need a local government digital service?](https://gds.blog.gov.uk/2012/03/07/does-local-government-need-a-local-government-digital-service/), Carl Haggerty
+
+## February
+
+* [Government as a local platform?](http://bm.wel.by/2012/02/03/government-as-a-local-platform/), Ben Welby
+
+# 2011
+
+## May
+
+* [Alpha(Local)Gov](http://bm.wel.by/2011/05/13/alphalocalgov/), Ben Welby
+* [Alpha.gov.uk ](http://andrewbeeken.co.uk/2011/05/12/alpha-gov-uk/), Andrew Beeken
