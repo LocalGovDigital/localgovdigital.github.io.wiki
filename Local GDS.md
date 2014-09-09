@@ -7,6 +7,8 @@ This is a collection of blog posts and articles about the "Local GDS" debate, wh
 
 ## September
 
+* [More Local GDS thoughts](http://carlhaggerty.wordpress.com/2014/09/09/more-local-gds-thoughts/), Carl Haggerty
+* [Why some centralising of local gov digital is needed](http://da.vebrig.gs/2014/09/09/why-some-centralising-of-local-gov-digital-is-needed/), Dave Briggs
 * [Why I support the creation of a local government digital service](http://www.theguardian.com/public-leaders-network/2014/sep/08/local-government-digital-service-gds?CMP=twt_gu), Ben Proctor, Guardian
 * [Call for a local digital service](http://www.ukauthority.com/news/4909/call-for-local-digital-service), UKAuthority.com
 * [LocalGov Digital: Socitm Response](http://localgovdigital.info/news/a-local-government-digital-service-our-thoughts-on-socitm-briefing/), LGD
