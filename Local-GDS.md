@@ -7,6 +7,7 @@ This is a collection of blog posts and articles about the "Local GDS" debate, wh
 
 ## September
 
+* [Why I support the creation of a local government digital service](http://www.theguardian.com/public-leaders-network/2014/sep/08/local-government-digital-service-gds?CMP=twt_gu), Ben Proctor, Guardian
 * [Call for a local digital service](http://www.ukauthority.com/news/4909/call-for-local-digital-service), UKAuthority.com
 * [LocalGov Digital: Socitm Response](http://localgovdigital.info/news/a-local-government-digital-service-our-thoughts-on-socitm-briefing/), LGD
 * [Socitm proposes the creation of a LGDS](http://www.socitm.net/news/socitm-proposes-creation-local-government-digital-service), Socitm
