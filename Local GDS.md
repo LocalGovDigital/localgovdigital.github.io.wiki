@@ -39,6 +39,7 @@ This is a collection of blog posts and articles about the "Local GDS" debate, wh
 ## March
 
 * [NLGN, Smart People, Smart Places: Realising Digital Local Government](http://www.nlgn.org.uk/public/2014/smart-people-smart-places-realising-digital-local-government/), Maia Beresford, NLGN
+* [NLGN think tank recommends LocalGov Digital lead sector review] (http://localgovdigital.info/news/nlgn-think-tank-recommends-localgov-digital-lead-sector-review/), Carl Haggerty, LocalGovDigital
 
 ## January
 
