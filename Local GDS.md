@@ -36,6 +36,10 @@ This is a collection of blog posts and articles about the "Local GDS" debate, wh
 * [No to single local government website, yes to common platform for local government tools and applications, says Socitm](http://www.socitm.net/press/no-single-local-government-website-yes-common-platform-local-government-tools-and-applications), Martin Ferguson, Vicky Sargent, Socitm
 * [Local government digital service series](http://bm.wel.by/series/local-government-digital-service/), Ben Welby
 
+## March
+
+* [NLGN, Smart People, Smart Places: Realising Digital Local Government](http://www.nlgn.org.uk/public/2014/smart-people-smart-places-realising-digital-local-government/), Maia Beresford, NLGN
+
 ## January
 
 * [  Could a government digital service for local government work?](http://www.theguardian.com/local-government-network/2014/jan/25/local-government-digital-service-gds), Ben Matthews in the Guardian
