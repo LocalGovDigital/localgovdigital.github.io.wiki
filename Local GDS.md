@@ -6,7 +6,10 @@ This is a collection of blog posts and articles about the "Local GDS" debate, wh
 # 2014
 
 ## September
+* [Local GDS – a disruptive responsibility for leadership](http://stevehallidaycio.wordpress.com/2014/09/30/local-gds-a-disruptive-responsibility-for-leadership/), Steve Halliday
+* [£7.6m for Local Digital GDS – What would you do?](http://stevehallidaycio.wordpress.com/2014/09/15/7-6m-for-local-digital-gds-what-would-you-do/), Steve Halliday
 * [We Need a Local GDS with Muscle and Teeth](http://therichardcopley.wordpress.com/2014/09/10/we-need-a-local-gds-with-muscle-and-teeth/), Richard Copley
+* [Should we have a Local GDS?](http://www.sarahlay.com/2014/09/should-we-have-a-local-gds/), Sarah Lay
 * [More Local GDS thoughts](http://carlhaggerty.wordpress.com/2014/09/09/more-local-gds-thoughts/), Carl Haggerty
 * [Why some centralising of local gov digital is needed](http://da.vebrig.gs/2014/09/09/why-some-centralising-of-local-gov-digital-is-needed/), Dave Briggs
 * [Why I support the creation of a local government digital service](http://www.theguardian.com/public-leaders-network/2014/sep/08/local-government-digital-service-gds?CMP=twt_gu), Ben Proctor, Guardian
