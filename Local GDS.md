@@ -7,6 +7,7 @@ This is a collection of blog posts and articles about the "Local GDS" debate, wh
 
 ## September
 * [Local GDS – a disruptive responsibility for leadership](http://stevehallidaycio.wordpress.com/2014/09/30/local-gds-a-disruptive-responsibility-for-leadership/), Steve Halliday
+* [Digital Government - a FAM future?](http://central-government.governmentcomputing.com/features/digital-government---a-fam-future-4389109), Chi Onwurah, Labour MP for Newcastle Central 
 * [Ask not: 'do we need a Local GDS?'](http://www.ukauthority.com/local-digital-news-blog/entry/4952/ask-not-do-we-need-a-local-gds), Phil Rumens
 * [Devo-digital](http://fromsmallseeds.wordpress.com/2014/09/23/devo-digital/), Sarah Prag
 * [£7.6m for Local Digital GDS – What would you do?](http://stevehallidaycio.wordpress.com/2014/09/15/7-6m-for-local-digital-gds-what-would-you-do/), Steve Halliday
