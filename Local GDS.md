@@ -19,7 +19,7 @@ This is a collection of blog posts and articles about the "Local GDS" debate, wh
 * [Call for a local digital service](http://www.ukauthority.com/news/4909/call-for-local-digital-service), UKAuthority.com
 * [LocalGov Digital: Socitm Response](http://localgovdigital.info/news/a-local-government-digital-service-our-thoughts-on-socitm-briefing/), LGD
 * [Socitm proposes the creation of a LGDS](http://www.socitm.net/news/socitm-proposes-creation-local-government-digital-service), Socitm
-
+* [Government must be a platform entrepreneur to deliver 'digital 2.0'](http://www.computerweekly.com/opinion/Government-must-be-a-platform-entrepreneur-to-deliver-digital-20), Mark Thompson
 
 ## August
 
