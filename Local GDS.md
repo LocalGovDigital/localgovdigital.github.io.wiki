@@ -38,7 +38,6 @@ This is a collection of blog posts and articles about the "Local GDS" debate, wh
 
 ## June
 
-* [The gubbins of government](http://www.youtube.com/watch?v=02__3UTqXmU), video by Mark Foden
 * [A single website for local government](http://philrumens.blogspot.co.uk/2014/06/this-week-ive-seen-discussion-about.html), Phil Rumens
 * [Could the ECB inspire a Local GDS? ](http://philrumens.blogspot.co.uk/2014/06/could-ecb-inspire-local-gds.html), Phil Rumens
 * [No to single local government website, yes to common platform for local government tools and applications, says Socitm](http://www.socitm.net/press/no-single-local-government-website-yes-common-platform-local-government-tools-and-applications), Martin Ferguson, Vicky Sargent, Socitm
@@ -67,6 +66,10 @@ This is a collection of blog posts and articles about the "Local GDS" debate, wh
 
 <blockquote class="twitter-tweet" lang="en"><p>I reckon it would be possible to build a GDS platform for all <a href="https://twitter.com/hashtag/localgov?src=hash">#localgov</a> for the price of the new Birmingham Library website <a href="https://twitter.com/hashtag/socitm2013?src=hash">#socitm2013</a></p>&mdash; Dominic Campbell (@dominiccampbell) <a href="https://twitter.com/dominiccampbell/statuses/410350404229427200">December 10, 2013</a></blockquote>
 <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
+
+## June
+
+* [The gubbins of government](http://www.youtube.com/watch?v=02__3UTqXmU), video by Mark Foden
 
 # 2012
 
