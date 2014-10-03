@@ -38,6 +38,7 @@ This is a collection of blog posts and articles about the "Local GDS" debate, wh
 
 ## June
 
+* [The gubbins of government](http://www.youtube.com/watch?v=02__3UTqXmU), video by Mark Foden
 * [A single website for local government](http://philrumens.blogspot.co.uk/2014/06/this-week-ive-seen-discussion-about.html), Phil Rumens
 * [Could the ECB inspire a Local GDS? ](http://philrumens.blogspot.co.uk/2014/06/could-ecb-inspire-local-gds.html), Phil Rumens
 * [No to single local government website, yes to common platform for local government tools and applications, says Socitm](http://www.socitm.net/press/no-single-local-government-website-yes-common-platform-local-government-tools-and-applications), Martin Ferguson, Vicky Sargent, Socitm
