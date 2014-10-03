@@ -42,6 +42,7 @@ This is a collection of blog posts and articles about the "Local GDS" debate, wh
 * [Could the ECB inspire a Local GDS? ](http://philrumens.blogspot.co.uk/2014/06/could-ecb-inspire-local-gds.html), Phil Rumens
 * [No to single local government website, yes to common platform for local government tools and applications, says Socitm](http://www.socitm.net/press/no-single-local-government-website-yes-common-platform-local-government-tools-and-applications), Martin Ferguson, Vicky Sargent, Socitm
 * [Local government digital service series](http://bm.wel.by/series/local-government-digital-service/), Ben Welby
+* [A shared web platform for local government?](https://ben.cheetham.me.uk/blog/2014/06/a-shared-web-platform-for-local-government/), Ben Cheetham
 
 ## March
 
