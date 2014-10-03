@@ -11,6 +11,7 @@ This is a collection of blog posts and articles about the "Local GDS" debate, wh
 * [Ask not: 'do we need a Local GDS?'](http://www.ukauthority.com/local-digital-news-blog/entry/4952/ask-not-do-we-need-a-local-gds), Phil Rumens
 * [Devo-digital](http://fromsmallseeds.wordpress.com/2014/09/23/devo-digital/), Sarah Prag
 * [£7.6m for Local Digital GDS – What would you do?](http://stevehallidaycio.wordpress.com/2014/09/15/7-6m-for-local-digital-gds-what-would-you-do/), Steve Halliday
+* [Kickstarting innovation in government IT](http://www.governmentcomputing.com/features/kickstarting-innovation-in-government-it-4369791), John Jackson
 * [We Need a Local GDS with Muscle and Teeth](http://therichardcopley.wordpress.com/2014/09/10/we-need-a-local-gds-with-muscle-and-teeth/), Richard Copley
 * [Should we have a Local GDS?](http://www.sarahlay.com/2014/09/should-we-have-a-local-gds/), Sarah Lay
 * [More Local GDS thoughts](http://carlhaggerty.wordpress.com/2014/09/09/more-local-gds-thoughts/), Carl Haggerty
