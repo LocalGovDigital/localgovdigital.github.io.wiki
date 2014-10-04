@@ -35,13 +35,18 @@ This is a collection of blog posts and articles about the "Local GDS" debate, wh
 * [Local government](http://blog.memespring.co.uk/2014/07/06/local-government/), Richard Pope
 * [One Local Gov Digital: some further thoughts](http://bytherye.com/?p=702), Rob Miller
 * [GDS for local? A shopping list, not a monolith.](https://fromsmallseeds.wordpress.com/2014/07/04/gds-for-local-a-shopping-list-not-a-monolith/), Sarah Prag
+* [Central? Local? Usable.](http://www.dxw.com/2014/07/centrallocal/), dxw
 
 ## June
 
 * [A single website for local government](http://philrumens.blogspot.co.uk/2014/06/this-week-ive-seen-discussion-about.html), Phil Rumens
 * [Could the ECB inspire a Local GDS? ](http://philrumens.blogspot.co.uk/2014/06/could-ecb-inspire-local-gds.html), Phil Rumens
 * [No to single local government website, yes to common platform for local government tools and applications, says Socitm](http://www.socitm.net/press/no-single-local-government-website-yes-common-platform-local-government-tools-and-applications), Martin Ferguson, Vicky Sargent, Socitm
-* [Local government digital service series](http://bm.wel.by/series/local-government-digital-service/), Ben Welby
+* [Local government digital service and the GDS design principles](http://bm.wel.by/2014/06/19/local-government-digital-service-gds-design-principles/), Ben Welby
+* [Local government digital service: how might it work?](http://bm.wel.by/2014/06/19/local-government-digital-service-work/), Ben Welby
+* [Local government digital service: build or buy?](http://bm.wel.by/2014/06/19/local-government-digital-service-build-buy/), Ben Welby
+* [Local government digital service: democracy](http://bm.wel.by/2014/06/19/local-government-digital-service-democracy/), Ben Welby
+* [On a local government digital service](http://bm.wel.by/2014/06/19/local-government-digital-service/), Ben Welby
 * [A shared web platform for local government?](https://ben.cheetham.me.uk/blog/2014/06/a-shared-web-platform-for-local-government/), Ben Cheetham
 
 ## March
