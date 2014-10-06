@@ -5,6 +5,10 @@ This is a collection of blog posts and articles about the "Local GDS" debate, wh
 
 # 2014
 
+# October
+
+* [Feature: Local GDS - an idea whose time has come, or a single point of failure?](http://www.ukauthority.com/local-digital-news-blog/entry/4965/feature-local-gds-an-idea-whose-time-has-come-or-a-single-point-of-failure), Mel Poluck
+
 ## September
 * [Local GDS – a disruptive responsibility for leadership](http://stevehallidaycio.wordpress.com/2014/09/30/local-gds-a-disruptive-responsibility-for-leadership/), Steve Halliday
 * [Digital Government - a FAM future?](http://central-government.governmentcomputing.com/features/digital-government---a-fam-future-4389109), Chi Onwurah, Labour MP for Newcastle Central 
