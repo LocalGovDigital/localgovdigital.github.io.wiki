@@ -7,6 +7,7 @@ This is a collection of blog posts and articles about the "Local GDS" debate, wh
 
 # October
 
+* [Guest blog: 'GDS inspirational but we don't need the Cabinet Office to save us'](http://www.ukauthority.com/local-digital-news-blog/entry/4967/guest-blog-gds-inspirational-but-we-dont-need-the-cabinet-office-to-save-us), Ben Proctor
 * [Feature: Local GDS - an idea whose time has come, or a single point of failure?](http://www.ukauthority.com/local-digital-news-blog/entry/4965/feature-local-gds-an-idea-whose-time-has-come-or-a-single-point-of-failure), Mel Poluck
 
 ## September
