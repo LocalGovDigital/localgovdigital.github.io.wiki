@@ -7,6 +7,8 @@ This is a collection of blog posts and articles about the "Local GDS" debate, wh
 
 # October
 
+* [What I will do next](http://jacattell.wordpress.com/2014/10/11/what-i-will-do-next/), James Cattell
+* [Interview: Government digital chief Mike Bracken on the next five years](http://www.computerweekly.com/news/2240230897/Interview-Government-digital-chief-Mike-Bracken-on-the-next-five-years-for-digital-government), Mike Bracken
 * [Guest blog: 'GDS inspirational but we don't need the Cabinet Office to save us'](http://www.ukauthority.com/local-digital-news-blog/entry/4967/guest-blog-gds-inspirational-but-we-dont-need-the-cabinet-office-to-save-us), Ben Proctor
 * [Feature: Local GDS - an idea whose time has come, or a single point of failure?](http://www.ukauthority.com/local-digital-news-blog/entry/4965/feature-local-gds-an-idea-whose-time-has-come-or-a-single-point-of-failure), Mel Poluck
 
