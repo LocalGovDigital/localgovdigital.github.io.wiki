@@ -7,6 +7,7 @@ This is a collection of blog posts and articles about the "Local GDS" debate, wh
 
 # October
 
+* [Socitm 2014: The digital challenges for local government IT leaders](http://www.computerweekly.com/blogs/editors-blog/2014/10/socitm-2014-the-digital-challe.html), Bryan Glick, Computer Weekly
 * [What I will do next](http://jacattell.wordpress.com/2014/10/11/what-i-will-do-next/), James Cattell
 * [Interview: Government digital chief Mike Bracken on the next five years](http://www.computerweekly.com/news/2240230897/Interview-Government-digital-chief-Mike-Bracken-on-the-next-five-years-for-digital-government), Mike Bracken
 * [Guest blog: 'GDS inspirational but we don't need the Cabinet Office to save us'](http://www.ukauthority.com/local-digital-news-blog/entry/4967/guest-blog-gds-inspirational-but-we-dont-need-the-cabinet-office-to-save-us), Ben Proctor
