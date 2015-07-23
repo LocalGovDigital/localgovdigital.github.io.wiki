@@ -3,9 +3,15 @@ This is a collection of blog posts and articles about the "Local GDS" debate, wh
 * **Local GDS**: a team for local government similar to GDS for central gov.
 * **local.gov.uk**: a single website for local government.
 
+# 2015
+
+## July
+
+* [Local Digital: How a Local Digital Service would work](https://medium.com/@postenterprise/local-digital-bda1bea9fce0), Tariq Rashid
+
 # 2014
 
-# October
+## October
 
 * [Socitm 2014: The digital challenges for local government IT leaders](http://www.computerweekly.com/blogs/editors-blog/2014/10/socitm-2014-the-digital-challe.html), Bryan Glick, Computer Weekly
 * [What I will do next](http://jacattell.wordpress.com/2014/10/11/what-i-will-do-next/), James Cattell
