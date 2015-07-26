@@ -12,11 +12,11 @@ This is a collection of blog posts and articles about the "Local GDS" debate, wh
 
 ## April
 
-* [Political parties push for a “local government digital service"](http://www.wearefuturegov.com/blog/smarter-and-more-collaborative-use-of-technology-and-data-could-save-local-government-billions), Abbey Kos, FutureGov
+* [Smarter and more collaborative use of technology and data could save local government billions](http://i-network.org.uk/title-political-parties-push-for-a-local-government-digital-service/), Phil Swann, iNetwork
 
 ## February
 
-* [Smarter and more collaborative use of technology and data could save local government billions](http://i-network.org.uk/title-political-parties-push-for-a-local-government-digital-service/), Phil Swann, iNetwork
+* [Political parties push for a “local government digital service"](http://www.wearefuturegov.com/blog/smarter-and-more-collaborative-use-of-technology-and-data-could-save-local-government-billions), Abbey Kos, FutureGov
 
 # 2014
 
