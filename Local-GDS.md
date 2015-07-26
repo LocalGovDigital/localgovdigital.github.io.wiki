@@ -12,6 +12,10 @@ This is a collection of blog posts and articles about the "Local GDS" debate, wh
 
 # 2014
 
+## November
+
+* [Labour digital review rejects Local GDS](https://www.publictechnology.net/articles/news/labour-digital-review-rejects-local-gds), Colin Marrs, Public Technology
+
 ## October
 
 * [Socitm 2014: The digital challenges for local government IT leaders](http://www.computerweekly.com/blogs/editors-blog/2014/10/socitm-2014-the-digital-challe.html), Bryan Glick, Computer Weekly
