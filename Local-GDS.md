@@ -117,6 +117,7 @@ This is a collection of blog posts and articles about the "Local GDS" debate, wh
 ## September
 
 * [Local GDS: A Skunkworks for Local Government?](http://blog.pezholio.co.uk/2012/09/local-gds-a-skunkworks-for-local-government/), Stuart Harrison
+* [A local GDS, for Local People](http://markbraggins.com/a-local-gds-for-local-people/), Mark Braggins
 
 ## June
 
