@@ -10,6 +10,10 @@ This is a collection of blog posts and articles about the "Local GDS" debate, wh
 * [Let's Get Digital: why we need a local Government Digital Service](http://central-government.governmentcomputing.com/features/lets-get-digital-why-we-need-a-local-government-digital-service-4630094), John Jackson, CIO, Camden Council
 * [Local Digital: How a Local Digital Service would work](https://medium.com/@postenterprise/local-digital-bda1bea9fce0), Tariq Rashid
 
+## April
+
+* [Political parties push for a “local government digital service"](http://i-network.org.uk/title-political-parties-push-for-a-local-government-digital-service/), Phil Swann, iNetwork
+
 # 2014
 
 ## November
