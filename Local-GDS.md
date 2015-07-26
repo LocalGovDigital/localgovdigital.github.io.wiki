@@ -114,6 +114,10 @@ This is a collection of blog posts and articles about the "Local GDS" debate, wh
 
 * [Where's LocalGov Digital?](http://philrumens.blogspot.co.uk/2012/12/wheres-localgov-digital.html), Phil Rumens
 
+## September
+
+* [Local GDS: A Skunkworks for Local Government?](http://blog.pezholio.co.uk/2012/09/local-gds-a-skunkworks-for-local-government/), Stuart Harrison
+
 ## June
 
 * [Does local government need a local government digital service?](https://gds.blog.gov.uk/2012/03/07/does-local-government-need-a-local-government-digital-service/), Carl Haggerty
