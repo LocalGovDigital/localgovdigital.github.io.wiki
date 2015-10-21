@@ -5,6 +5,10 @@ This is a collection of blog posts and articles about the "Local GDS" debate, wh
 
 # 2015
 
+## October
+
+* [SOCITM 2015 Review – Local government does need a critical mass of revolutionaries](http://diginomica.com/2015/10/21/socitm-2015-review-local-government-does-need-a-critical-mass-of-revolutionaries/#.Vic68hNVikp), Derek du Preez
+
 ## July
 
 * [Let's Get Digital: why we need a local Government Digital Service](http://central-government.governmentcomputing.com/features/lets-get-digital-why-we-need-a-local-government-digital-service-4630094), John Jackson, CIO, Camden Council
