@@ -7,6 +7,7 @@ This is a collection of blog posts and articles about the "Local GDS" debate, wh
 
 ## October
 
+* [Digital transformation will not happen across local government - so what's the alternative?](http://www.computerweekly.com/blogs/editors-blog/2015/10/digital-transformation-will-no.html), Bryan Glick
 * [SOCITM 2015 Review – Local government does need a critical mass of revolutionaries](http://diginomica.com/2015/10/21/socitm-2015-review-local-government-does-need-a-critical-mass-of-revolutionaries/#.Vic68hNVikp), Derek du Preez
 
 ## July
