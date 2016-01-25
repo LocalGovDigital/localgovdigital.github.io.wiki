@@ -3,6 +3,10 @@ This is a collection of blog posts and articles about the "Local GDS" debate, wh
 * **Local GDS**: a team for local government similar to GDS for central gov.
 * **local.gov.uk**: a single website for local government.
 
+# 2016
+
+* [There is no such thing as local government](https://medium.com/@joshuamouldey/there-is-no-such-thing-as-local-government-23951f8b1e7#.nhj35qsc5), Joshua Mouldey
+
 # 2015
 
 ## October
