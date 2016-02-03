@@ -7,6 +7,7 @@ This is a collection of blog posts and articles about the "Local GDS" debate, wh
 
 ## January
 
+* [GDS for Local Government](http://www.hamishbuchanan.com/article/gds-local-government), Hamish Buchanan 
 * [There is no such thing as local government](https://medium.com/@joshuamouldey/there-is-no-such-thing-as-local-government-23951f8b1e7#.nhj35qsc5), Joshua Mouldey
 
 # 2015
