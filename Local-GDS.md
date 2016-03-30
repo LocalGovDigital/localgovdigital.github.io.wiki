@@ -5,6 +5,10 @@ This is a collection of blog posts and articles about the "Local GDS" debate, wh
 
 # 2016
 
+## April
+
+[3 Steps to Save Local Digital Government](https://medium.com/@EddieACopeland/3-steps-to-save-local-digital-government-5e9706c1a4a9#.f18m83nb8), Eddie Copeland 
+
 ## January
 
 * [GDS for Local Government](http://www.hamishbuchanan.com/article/gds-local-government), Hamish Buchanan 
