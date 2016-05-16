@@ -7,7 +7,7 @@ This is a collection of blog posts and articles about the "Local GDS" debate, wh
 
 ## May
 
-* [The case for a local GDS and local GDS standards](http://www.eduserv.org.uk/insight/reports/The-case-for-a-local-GDS-and-local-GDS-standards), Eduserve
+* [The case for a local GDS and local GDS standards](http://www.eduserv.org.uk/insight/reports/The-case-for-a-local-GDS-and-local-GDS-standards), Eduserv
 
 ## April
 
