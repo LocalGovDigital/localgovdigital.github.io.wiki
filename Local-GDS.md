@@ -5,6 +5,10 @@ This is a collection of blog posts and articles about the "Local GDS" debate, wh
 
 # 2016
 
+## May
+
+* [The case for a local GDS and local GDS standards](http://www.eduserv.org.uk/insight/reports/The-case-for-a-local-GDS-and-local-GDS-standards), Eduserve
+
 ## April
 
 * [How can local government get good at digital?](http://www.nesta.org.uk/blog/how-can-local-government-get-good-digital), Mandeep Hothi 
