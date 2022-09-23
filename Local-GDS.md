@@ -91,7 +91,7 @@ This is a collection of blog posts and articles about the "Local GDS" debate, wh
 * [What should digital government look like in the local government sector?](http://policybytes.org.uk/digital-government-look-like-local-government-sector/), Eddie Copeland
 * [Local government](http://blog.memespring.co.uk/2014/07/06/local-government/), Richard Pope
 * [A local GDS could probably add value but is it the right thing to do?](http://benproctor.co.uk/?p=126), Ben Proctor
-* [One Local Gov Digital: some further thoughts](http://bytherye.com/?p=702), Rob Miller
+* [One Local Gov Digital: some further thoughts](https://bytherye.com/2014/07/04/one-local-gov-digital-some-further-thoughts/), Rob Miller
 * [GDS for local? A shopping list, not a monolith.](https://fromsmallseeds.wordpress.com/2014/07/04/gds-for-local-a-shopping-list-not-a-monolith/), Sarah Prag
 * [Central? Local? Usable.](http://www.dxw.com/2014/07/centrallocal/), dxw
 
