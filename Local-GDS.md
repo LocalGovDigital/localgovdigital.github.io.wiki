@@ -3,6 +3,12 @@ This is a collection of blog posts and articles about the "Local GDS" debate, wh
 * **Local GDS**: a team for local government similar to GDS for central gov.
 * **local.gov.uk**: a single website for local government.
 
+# 2022
+
+## September
+
+* [Revolution not Evolution 2022 — back to the start for local government?](https://medium.com/@Chris_Burkill/revolution-not-evolution-in-2022-going-back-to-the-start-in-local-government-22275ec212aa), Chris Burkill
+
 # 2016
 
 ## May
