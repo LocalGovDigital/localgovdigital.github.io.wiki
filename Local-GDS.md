@@ -5,6 +5,10 @@ This is a collection of blog posts and articles about the "Local GDS" debate, wh
 
 # 2022
 
+## December
+
+* [Podcast: Why the public sector urgently needs to embrace society's digital transformation](https://business-school-expertise.exeter.ac.uk/article/digitalisation-public-sector/), Mark Thompson
+
 ## September
 
 * [Revolution not Evolution 2022 — back to the start for local government?](https://medium.com/@Chris_Burkill/revolution-not-evolution-in-2022-going-back-to-the-start-in-local-government-22275ec212aa), Chris Burkill
