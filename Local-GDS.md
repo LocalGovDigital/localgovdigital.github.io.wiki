@@ -9,6 +9,10 @@ This is a collection of blog posts and articles about the "Local GDS" debate, wh
 
 * [Revolution not Evolution 2022 — back to the start for local government?](https://medium.com/@Chris_Burkill/revolution-not-evolution-in-2022-going-back-to-the-start-in-local-government-22275ec212aa), Chris Burkill
 
+## July
+
+* [Learning from Heart FM: How platform thinking can transform our local services](https://blog.jadu.net/blog/learning-from-heart-fm-how-platform-thinking-can-transform-our-local-services), Mark Thompson
+
 # 2016
 
 ## May
