@@ -140,11 +140,6 @@ This is a collection of blog posts and articles about the "Local GDS" debate, wh
 
 # 2013
 
-## December
-
-<blockquote class="twitter-tweet" lang="en"><p>I reckon it would be possible to build a GDS platform for all <a href="https://twitter.com/hashtag/localgov?src=hash">#localgov</a> for the price of the new Birmingham Library website <a href="https://twitter.com/hashtag/socitm2013?src=hash">#socitm2013</a></p>&mdash; Dominic Campbell (@dominiccampbell) <a href="https://twitter.com/dominiccampbell/statuses/410350404229427200">December 10, 2013</a></blockquote>
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
-
 ## November
 
 * [The future of local government services](http://youtu.be/BbbdHJS2t8I), video Mark Foden, Mark Thompson, Anthony Kemp
