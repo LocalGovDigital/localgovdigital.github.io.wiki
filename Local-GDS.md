@@ -8,6 +8,7 @@ This is a collection of blog posts and articles about the "Local GDS" debate, wh
 ## March
 
 * [Helping local digital work - Should there be a Local Government Digital Service?](https://medium.com/@jamestplunkett/helping-local-digital-work-b628178df647), James Plunkett
+* [A Local Govt GDS?](https://www.linkedin.com/posts/richard-godfrey-syncity_a-local-govt-gds-activity-7171111343155085314-fcd8), Richard Godfrey
 
 # 2022
 
