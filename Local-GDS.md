@@ -8,10 +8,11 @@ Given the age of some of the articles some of the links no longer work; I've lef
 # 2024
 
 ## March
-* [Even more thoughts on a new Local Government Digital Service](https://medium.com/@markthompson2442/even-more-thoughts-on-a-new-local-government-digital-service-103bb95c000c), Mark Thompson
 * [Further thoughts on a new Local Government Digital Service](https://chiefdigitalofficer4london.medium.com/further-thoughts-on-a-new-local-government-digital-service-24fce01be865), Theo Blackwell
 * [Helping local digital work - Should there be a Local Government Digital Service?](https://medium.com/@jamestplunkett/helping-local-digital-work-b628178df647), James Plunkett
 * [A Local Govt GDS?](https://www.linkedin.com/posts/richard-godfrey-syncity_a-local-govt-gds-activity-7171111343155085314-fcd8), Richard Godfrey
+* [Even more thoughts on a new Local Government Digital Service](https://medium.com/@markthompson2442/even-more-thoughts-on-a-new-local-government-digital-service-103bb95c000c), Mark Thompson
+* [A local digital tripartite](https://philrumens.blogspot.com/2024/03/local-gds-march-2024.html), Mark Thompson
 
 # 2022
 
