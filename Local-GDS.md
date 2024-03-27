@@ -14,7 +14,7 @@ Given the age of some of the articles some of the links no longer work; I've lef
 * [Even more thoughts on a new Local Government Digital Service](https://medium.com/@markthompson2442/even-more-thoughts-on-a-new-local-government-digital-service-103bb95c000c), Mark Thompson
 * [A local digital tripartite](https://philrumens.blogspot.com/2024/03/local-gds-march-2024.html), Phil Rumens
 * [Structural solutions for structural problems](https://www.linkedin.com/pulse/structural-solutions-problems-dave-briggs-mmtse/), Dave Briggs
-
+* [The challenge in the discussions around a local GDS and other such things](https://carlhaggerty.wordpress.com/2024/03/27/the-challenge-in-the-discussions-around-a-local-gds-and-other-such-things/), Carl Haggerty
 
 # 2022
 
