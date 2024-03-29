@@ -15,7 +15,7 @@ Given the age of some of the articles some of the links no longer work; I've lef
 * [A local digital tripartite](https://philrumens.blogspot.com/2024/03/local-gds-march-2024.html), Phil Rumens
 * [Structural solutions for structural problems](https://www.linkedin.com/pulse/structural-solutions-problems-dave-briggs-mmtse/), Dave Briggs
 * [The challenge in the discussions around a local GDS and other such things](https://carlhaggerty.wordpress.com/2024/03/27/the-challenge-in-the-discussions-around-a-local-gds-and-other-such-things/), Carl Haggerty
-* [Do we need a new focus on local digital services(https://www.linkedin.com/pulse/do-we-need-new-focus-local-digital-services-jos-creese-ts6ze/), Jos Creese
+* [Do we need a new focus on local digital services](https://www.linkedin.com/pulse/do-we-need-new-focus-local-digital-services-jos-creese-ts6ze/), Jos Creese
 
 
 # 2022
