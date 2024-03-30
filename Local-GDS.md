@@ -16,6 +16,7 @@ Given the age of some of the articles some of the links no longer work; I've lef
 * [Structural solutions for structural problems](https://www.linkedin.com/pulse/structural-solutions-problems-dave-briggs-mmtse/), Dave Briggs
 * [The challenge in the discussions around a local GDS and other such things](https://carlhaggerty.wordpress.com/2024/03/27/the-challenge-in-the-discussions-around-a-local-gds-and-other-such-things/), Carl Haggerty
 * [Do we need a new focus on local digital services](https://www.linkedin.com/pulse/do-we-need-new-focus-local-digital-services-jos-creese-ts6ze/), Jos Creese
+* [Should there be a Local GDS? Probably not. It Depends.](https://www.bigtown.star-one.org.uk/localgov-digital-strategy-and-manifesto/2024/should-there-be-local-gds-probably-not-it-depends), Simon Gray
 
 
 # 2022
