@@ -7,6 +7,9 @@ Given the age of some of the articles some of the links no longer work; I've lef
 
 # 2024
 
+## April
+* [The future of digital services in local government](https://medium.com/desiderium-sciendi/the-future-of-digital-services-in-local-government-287cd7d310bb), David Durant
+
 ## March
 * [Further thoughts on a new Local Government Digital Service](https://chiefdigitalofficer4london.medium.com/further-thoughts-on-a-new-local-government-digital-service-24fce01be865), Theo Blackwell
 * [Helping local digital work - Should there be a Local Government Digital Service?](https://medium.com/@jamestplunkett/helping-local-digital-work-b628178df647), James Plunkett
