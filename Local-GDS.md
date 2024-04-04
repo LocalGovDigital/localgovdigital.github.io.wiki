@@ -9,6 +9,7 @@ Given the age of some of the articles some of the links no longer work; I've lef
 
 ## April
 * [The future of digital services in local government](https://medium.com/desiderium-sciendi/the-future-of-digital-services-in-local-government-287cd7d310bb), David Durant
+* [A Tight-Loose Collective Operating Model for Local Government](https://medium.com/@markthompson2442/a-tight-loose-collective-operating-model-for-local-government-619ff719ae7d), Mark Thompson
 
 ## March
 * [Further thoughts on a new Local Government Digital Service](https://chiefdigitalofficer4london.medium.com/further-thoughts-on-a-new-local-government-digital-service-24fce01be865), Theo Blackwell
