@@ -7,6 +7,9 @@ Given the age of some of the articles some of the links no longer work; I've lef
 
 # 2024
 
+## August
+* [Vision for a Local Government Centre for Digital Technology](https://www.linkedin.com/pulse/vision-local-government-centre-digital-technology-b5d2e/), Councillor Louise Gittins
+
 ## April
 * [The future of digital services in local government](https://medium.com/desiderium-sciendi/the-future-of-digital-services-in-local-government-287cd7d310bb), David Durant
 * [A Tight-Loose Collective Operating Model for Local Government](https://medium.com/@markthompson2442/a-tight-loose-collective-operating-model-for-local-government-619ff719ae7d), Mark Thompson
