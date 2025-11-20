@@ -1,0 +1,1 @@
+[This page now lives here](https://github.com/LocalGovDigital/localgovdigital.github.io/wiki/GDS%E2%80%90Local).
