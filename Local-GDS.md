@@ -13,7 +13,7 @@ Given the age of some of the articles some of the links no longer work; I've lef
 # 2024
 
 ## October
-* [Our part in the digital centre for government](https://localgovdrupal.org/news/2024/our-part-digital-centre-government), Ian Murray MP
+* [Our part in the digital centre for government](https://localgovdrupal.org/news/2024/our-part-digital-centre-government), Will Callaghan
 
 ## August
 * [Vision for a Local Government Centre for Digital Technology](https://www.linkedin.com/pulse/vision-local-government-centre-digital-technology-b5d2e/), Councillor Louise Gittins
