@@ -8,7 +8,7 @@ Given the age of some of the articles some of the links no longer work; I've lef
 # 2025
 
 ## November
-* [People across UK to benefit from easier access to local services as councils get digital boost](https://www.gov.uk/government/news/people-across-uk-to-benefit-from-easier-access-to-local-services-as-councils-get-digital-boost), Ian Murray
+* [People across UK to benefit from easier access to local services as councils get digital boost](https://www.gov.uk/government/news/people-across-uk-to-benefit-from-easier-access-to-local-services-as-councils-get-digital-boost), Ian Murray MP
 
 # 2024
 
