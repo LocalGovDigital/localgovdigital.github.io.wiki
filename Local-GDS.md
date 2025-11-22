@@ -5,10 +5,15 @@ This is a collection of blog posts and articles about the "Local GDS" debate, wh
 
 Given the age of some of the articles some of the links no longer work; I've left them in so that the topics can still be seen.
 
+# 2025
+
+## November
+* [People across UK to benefit from easier access to local services as councils get digital boost](https://www.gov.uk/government/news/people-across-uk-to-benefit-from-easier-access-to-local-services-as-councils-get-digital-boost), Will Callaghan
+
 # 2024
 
 ## October
-* [Our part in the digital centre for government](https://localgovdrupal.org/news/2024/our-part-digital-centre-government), Will Callaghan
+* [Our part in the digital centre for government](https://localgovdrupal.org/news/2024/our-part-digital-centre-government), Ian Murray MP
 
 ## August
 * [Vision for a Local Government Centre for Digital Technology](https://www.linkedin.com/pulse/vision-local-government-centre-digital-technology-b5d2e/), Councillor Louise Gittins
