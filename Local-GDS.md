@@ -1,14 +1,19 @@
-This is a collection of blog posts and articles about the "Local GDS" debate, which focusses on two ideas, as well as other topics:
+This is a collection of blog posts and articles which form part of the "Local GDS" debate. I have only included opinion pieces, not news articles.
 
-* **Local GDS**: a team for local government similar to GDS for central gov.
-* **local.gov.uk**: a single website for local government.
+The debate focuses on ideas around the creation of a team, unit, or organisation to support the digital transformation and delivery of local public services.
 
 Given the age of some of the articles some of the links no longer work; I've left them in so that the topics can still be seen.
 
 # 2025
 
 ## November
+* [GDS Local: Long Arcs and Hopeful Horizons](https://carlhaggerty.wordpress.com/2025/11/25/gds-local-long-arcs-and-hopeful-horizons/), Carl Haggerty
+* [Welcome GDS Local](https://localgov.digital/2025/11/25/welcome-gds-local/), Sarah Lay
+* [Is the launch of GDS Local a turning point for local government and public services?](https://www.linkedin.com/pulse/launch-gds-local-turning-point-government-public-services-hughes-xj86e/), Steve Hughes
 * [People across UK to benefit from easier access to local services as councils get digital boost](https://www.gov.uk/government/news/people-across-uk-to-benefit-from-easier-access-to-local-services-as-councils-get-digital-boost), Ian Murray MP
+
+## February
+* [Local digital: SPRINT!](https://curiouscatherinehowe.medium.com/local-digital-sprint-43304da3b369), Catherie Howe
 
 # 2024
 
@@ -106,7 +111,7 @@ Given the age of some of the articles some of the links no longer work; I've lef
 
 ## September
 * [Local GDS – a disruptive responsibility for leadership](http://stevehallidaycio.wordpress.com/2014/09/30/local-gds-a-disruptive-responsibility-for-leadership/), Steve Halliday
-* [Digital Government - a FAM future?](http://central-government.governmentcomputing.com/features/digital-government---a-fam-future-4389109), Chi Onwurah, Labour MP for Newcastle Central 
+* [Digital Government - a FAM future?](http://central-government.governmentcomputing.com/features/digital-government---a-fam-future-4389109), Chi Onwurah MP
 * [Ask not: 'do we need a Local GDS?'](http://www.ukauthority.com/local-digital-news-blog/entry/4952/ask-not-do-we-need-a-local-gds), Phil Rumens
 * [Devo-digital](http://fromsmallseeds.wordpress.com/2014/09/23/devo-digital/), Sarah Prag
 * [£7.6m for Local Digital GDS – What would you do?](http://stevehallidaycio.wordpress.com/2014/09/15/7-6m-for-local-digital-gds-what-would-you-do/), Steve Halliday
